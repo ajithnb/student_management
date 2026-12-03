@@ -1,0 +1,53 @@
+###
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username": "joyal",
+    "email": "joyal@gmail.com",
+    "password": "1234567"
+}
+
+###
+POST http://127.0.0.1:8000/login/
+Content-Type: application/json
+
+{
+    "username": "joyal",
+    "password": "1234567"
+}
+
+###
+POST http://127.0.0.1:8000/students/
+Content-Type: application/json
+Authorization: Token 1376479045baa59c0c25fa9c9e7fa07fb28d7848
+
+{
+    "name": "Joyal",
+    "roll_number": "110",
+    "course": "MCA",
+    "age": 22,
+    "place": "wayanad"
+}
+
+###
+GET http://127.0.0.1:8000/students/
+Accept: application/json
+Authorization: Token 1376479045baa59c0c25fa9c9e7fa07fb28d7848
+
+###
+PUT  http://127.0.0.1:8000/students/1/
+Content-Type: application/json
+Authorization: Token 3d9a34cc2847fb3556db0cbeae948af66a7a9dfd
+
+{
+    "name": "Ajith",
+    "roll_number": "103",
+    "course": "BCA",
+    "age": 21,
+    "place": "wayanad"
+}
+
+###
+DELETE http://127.0.0.1:8000/students/5/
+Authorization: Token 1376479045baa59c0c25fa9c9e7fa07fb28d7848
